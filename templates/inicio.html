@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ titulo }}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf7ff;
+            color: #333;
+            text-align: center;
+            margin-top: 50px;
+        }
+        h1 {
+            color: #0077cc;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background-color: #0077cc;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 6px;
+        }
+        a:hover {
+            background-color: #005999;
+        }
+    </style>
+</head>
+<body>
+    <h1>{{ mensaje }}</h1>
+    <p>Esta es la página principal renderizada con una plantilla HTML.</p>
+    <a href="/hola/">Ir a la página de saludo 👋</a>
+</body>
+</html>
